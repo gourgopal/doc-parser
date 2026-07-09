@@ -135,7 +135,7 @@ export function useStatementParser() {
 
   const callGemini = async (text) => {
     // Call the Cloudflare worker
-    const response = await fetch('/functions/analyze', {
+    const response = await fetch('/analyze', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ text })
